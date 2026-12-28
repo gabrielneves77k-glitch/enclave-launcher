@@ -1,31 +1,34 @@
 {
-    "versao":  "1.2",
-    "aviso":  "nova skin staff msc e fem|ip atualizado",
+    "versao":  "1,3",
+    "aviso":  "Data OFC Implementada",
     "pacote":  null,
     "arquivos":  [
                      {
-                         "caminho":  "modloader/skins/hfyri.dff",
-                         "url":  "hfyri.dff",
-                         "hash":  "6DE90DC2253B0A54A96314AD4CF4F028A418B9CBFB0388536122F66387F4F35F"
-                     },
-                     {
-                         "caminho":  "modloader/skins/hfyri.txd",
-                         "url":  "hfyri.txd",
-                         "hash":  "EEFD895C47E273A36464257277DF48218AF7988AF612359F01C3C0EB3F27F13C"
-                     },
-                     {
-                         "caminho":  "modloader/skins/hfyst.dff",
-                         "url":  "hfyst.dff",
+                         "caminho":  "modloader/skins/wfyclot.dff",
+                         "url":  "wfyclot.dff",
                          "hash":  "C83449181D6635169B5703FE80A12C594803A3ED42DCA2A21F5330C2E07CA3C3"
                      },
                      {
-                         "caminho":  "modloader/skins/hfyst.txd",
-                         "url":  "hfyst.txd",
+                         "caminho":  "modloader/skins/wfyclot.txd",
+                         "url":  "wfyclot.txd",
                          "hash":  "06C9F4CBA1EEC8F557A54D451ABE14ED01C969C9BAB7C6D0D406D8295CA893A4"
+                     },
+                     {
+                         "caminho":  "modloader/skins/wmyclot.dff",
+                         "url":  "wmyclot.dff",
+                         "hash":  "6DE90DC2253B0A54A96314AD4CF4F028A418B9CBFB0388536122F66387F4F35F"
+                     },
+                     {
+                         "caminho":  "modloader/skins/wmyclot.txd",
+                         "url":  "wmyclot.txd",
+                         "hash":  "EEFD895C47E273A36464257277DF48218AF7988AF612359F01C3C0EB3F27F13C"
                      }
                  ],
     "remover":  [
-
+                    "modloader/skins/hfyri.dff",
+                    "modloader/skins/hfyri.txd",
+                    "modloader/skins/hfyst.dff",
+                    "modloader/skins/hfyst.txd"
                 ],
     "servidor":  {
                      "ip":  "198.50.195.140",
@@ -33,8 +36,8 @@
                      "nome":  "ENCLAVE ROLEPLAY #1"
                  },
     "anuncio":  {
-                    "id":  "20261224190619",
+                    "id":  "20261228151125",
                     "titulo":  "AVISO",
-                    "texto":  "nova skin staff|ip atualizado"
+                    "texto":  "Data OFC Implementada"
                 }
 }
